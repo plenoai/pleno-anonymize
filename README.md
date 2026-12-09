@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has moved into [`plenoai/pleno-dlp`](https://github.com/plenoai/pleno-dlp/tree/main/anonymize) under `anonymize/` and is archived. Open issues and pull requests there.
+
 # pleno-anonymize
 
 <p align="center">
